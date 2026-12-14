@@ -1,0 +1,19 @@
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependensi dan hasil build lokal
+node_modules/
+dist/
+build/
+
+# Log dan file sementara
+npm-debug.log*
+*.log
+.env
+.env.*
+!.env.example
+
+# Cache Vercel lokal
+.vercel/

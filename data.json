@@ -1,0 +1,722 @@
+﻿[
+    {
+        "month":  1,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  54,
+        "orders":  43,
+        "id":  1,
+        "year":  2025
+    },
+    {
+        "month":  1,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  43,
+        "orders":  34,
+        "id":  2,
+        "year":  2025
+    },
+    {
+        "month":  1,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  75,
+        "orders":  60,
+        "id":  3,
+        "year":  2025
+    },
+    {
+        "month":  1,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  71,
+        "orders":  57,
+        "id":  4,
+        "year":  2025
+    },
+    {
+        "month":  1,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  68,
+        "orders":  54,
+        "id":  5,
+        "year":  2025
+    },
+    {
+        "month":  1,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  57,
+        "orders":  46,
+        "id":  6,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  58,
+        "orders":  46,
+        "id":  7,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  56,
+        "orders":  45,
+        "id":  8,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  99,
+        "orders":  79,
+        "id":  9,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  49,
+        "orders":  39,
+        "id":  10,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  48,
+        "orders":  38,
+        "id":  11,
+        "year":  2025
+    },
+    {
+        "month":  2,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  56,
+        "orders":  45,
+        "id":  12,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  77,
+        "orders":  62,
+        "id":  13,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  79,
+        "orders":  63,
+        "id":  14,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  114,
+        "orders":  91,
+        "id":  15,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  53,
+        "orders":  42,
+        "id":  16,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  75,
+        "orders":  60,
+        "id":  17,
+        "year":  2025
+    },
+    {
+        "month":  3,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  103,
+        "orders":  82,
+        "id":  18,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  83,
+        "orders":  66,
+        "id":  19,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  112,
+        "orders":  90,
+        "id":  20,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  90,
+        "orders":  72,
+        "id":  21,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  55,
+        "orders":  44,
+        "id":  22,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  75,
+        "orders":  60,
+        "id":  23,
+        "year":  2025
+    },
+    {
+        "month":  4,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  109,
+        "orders":  87,
+        "id":  24,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  103,
+        "orders":  82,
+        "id":  25,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  95,
+        "orders":  76,
+        "id":  26,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  79,
+        "orders":  63,
+        "id":  27,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  87,
+        "orders":  70,
+        "id":  28,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  103,
+        "orders":  82,
+        "id":  29,
+        "year":  2025
+    },
+    {
+        "month":  5,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  73,
+        "orders":  58,
+        "id":  30,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  76,
+        "orders":  61,
+        "id":  31,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  113,
+        "orders":  90,
+        "id":  32,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  77,
+        "orders":  62,
+        "id":  33,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  110,
+        "orders":  88,
+        "id":  34,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  109,
+        "orders":  87,
+        "id":  35,
+        "year":  2025
+    },
+    {
+        "month":  6,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  98,
+        "orders":  78,
+        "id":  36,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  75,
+        "orders":  60,
+        "id":  37,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  128,
+        "orders":  102,
+        "id":  38,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  85,
+        "orders":  68,
+        "id":  39,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  118,
+        "orders":  94,
+        "id":  40,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  80,
+        "orders":  64,
+        "id":  41,
+        "year":  2025
+    },
+    {
+        "month":  7,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  107,
+        "orders":  86,
+        "id":  42,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  121,
+        "orders":  97,
+        "id":  43,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  99,
+        "orders":  79,
+        "id":  44,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  83,
+        "orders":  66,
+        "id":  45,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  80,
+        "orders":  64,
+        "id":  46,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  104,
+        "orders":  83,
+        "id":  47,
+        "year":  2025
+    },
+    {
+        "month":  8,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  112,
+        "orders":  90,
+        "id":  48,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  90,
+        "orders":  72,
+        "id":  49,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  109,
+        "orders":  87,
+        "id":  50,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  92,
+        "orders":  74,
+        "id":  51,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  128,
+        "orders":  102,
+        "id":  52,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  115,
+        "orders":  92,
+        "id":  53,
+        "year":  2025
+    },
+    {
+        "month":  9,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  138,
+        "orders":  110,
+        "id":  54,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  131,
+        "orders":  105,
+        "id":  55,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  105,
+        "orders":  84,
+        "id":  56,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  132,
+        "orders":  106,
+        "id":  57,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  130,
+        "orders":  104,
+        "id":  58,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  111,
+        "orders":  89,
+        "id":  59,
+        "year":  2025
+    },
+    {
+        "month":  10,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  119,
+        "orders":  95,
+        "id":  60,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  99,
+        "orders":  79,
+        "id":  61,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  111,
+        "orders":  89,
+        "id":  62,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  121,
+        "orders":  97,
+        "id":  63,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  110,
+        "orders":  88,
+        "id":  64,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  149,
+        "orders":  119,
+        "id":  65,
+        "year":  2025
+    },
+    {
+        "month":  11,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  138,
+        "orders":  110,
+        "id":  66,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Kaos",
+        "category":  "Fashion",
+        "price":  85000,
+        "units":  129,
+        "orders":  103,
+        "id":  67,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Sepatu",
+        "category":  "Fashion",
+        "price":  220000,
+        "units":  123,
+        "orders":  98,
+        "id":  68,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Headset",
+        "category":  "Elektronik",
+        "price":  150000,
+        "units":  136,
+        "orders":  109,
+        "id":  69,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Power Bank",
+        "category":  "Elektronik",
+        "price":  180000,
+        "units":  102,
+        "orders":  82,
+        "id":  70,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Botol Minum",
+        "category":  "Lifestyle",
+        "price":  65000,
+        "units":  124,
+        "orders":  99,
+        "id":  71,
+        "year":  2025
+    },
+    {
+        "month":  12,
+        "product":  "Tas",
+        "category":  "Lifestyle",
+        "price":  125000,
+        "units":  99,
+        "orders":  79,
+        "id":  72,
+        "year":  2025
+    }
+]

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="description" content="Dashboard interaktif untuk menganalisis data simulasi penjualan toko online tahun 2025.">
+  <title>SalesVision — Dashboard Penjualan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+      <a class="brand" href="#overview" aria-label="SalesVision, ke ringkasan">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 17.5 9 12l3.2 3.2L20 7.5M14.5 7.5H20V13"/></svg>
+        </span>
+        <span>Sales<span class="brand-accent">Vision</span></span>
+      </a>
+      <div class="nav-caption">MENU UTAMA</div>
+      <nav class="navigation">
+        <a class="nav-link active" href="#overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+          Ringkasan
+        </a>
+        <a class="nav-link" href="#charts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5h16M6.5 16V10m5 6V5m5 11v-4"/></svg>
+          Analitik
+        </a>
+        <a class="nav-link" href="#sales-table">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9 9.5v10M15 9.5v10"/></svg>
+          Data penjualan
+        </a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+        </span>
+        <strong>Data simulasi</strong>
+        <p>Dataset ini dibuat untuk keperluan pembelajaran, bukan data bisnis nyata.</p>
+      </div>
+      <div class="sidebar-footer">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Dashboard aktif</span>
+        <span class="year-label">2025</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="sidebar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg>
+        </button>
+        <div class="breadcrumb"><span>Dashboard</span><span class="breadcrumb-divider">/</span><strong>Ringkasan</strong></div>
+        <div class="topbar-actions">
+          <span class="dataset-badge"><span aria-hidden="true"></span> Dataset simulasi</span>
+          <button class="icon-button theme-button" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" title="Ganti tema">
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2m9.5-9.5h-2m-15 0h-2m16.2-6.2-1.4 1.4M6.7 17.3l-1.4 1.4m13.4 0-1.4-1.4M6.7 6.7 5.3 5.3"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">ANALITIK TOKO ONLINE · 2025</p>
+            <h1 id="page-title">Ringkasan penjualan</h1>
+            <p class="page-description">Pantau performa penjualan dan temukan insight bisnis dalam satu tampilan.</p>
+          </div>
+          <button class="button button-outline export-button" id="export-button" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 16v3.5h15V16"/></svg>
+            Export CSV
+          </button>
+        </section>
+
+        <section class="filter-panel" aria-label="Filter data">
+          <div class="filter-heading">
+            <span class="filter-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5h16l-6.2 7.2v5.1l-3.6 1.8v-6.9L4 5.5Z"/></svg>
+            </span>
+            <div><strong>Filter data</strong><span>Sesuaikan ringkasan yang ditampilkan</span></div>
+          </div>
+          <div class="filter-controls">
+            <label class="select-field"><span>Periode</span>
+              <select id="period-filter">
+                <option value="all">Sepanjang tahun</option>
+                <option value="0">Kuartal 1</option>
+                <option value="1">Kuartal 2</option>
+                <option value="2">Kuartal 3</option>
+                <option value="3">Kuartal 4</option>
+              </select>
+            </label>
+            <label class="select-field"><span>Kategori produk</span>
+              <select id="category-filter">
+                <option value="all">Semua kategori</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Elektronik">Elektronik</option>
+                <option value="Lifestyle">Lifestyle</option>
+              </select>
+            </label>
+            <button class="button button-quiet reset-button" id="reset-filters" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11a7.5 7.5 0 1 1 2.2 5.3M4.5 5.5V11h5.5"/></svg>
+              Reset filter
+            </button>
+          </div>
+        </section>
+
+        <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+
+        <section class="kpi-grid" aria-label="Statistik ringkasan">
+          <article class="kpi-card">
+            <div class="kpi-top"><span class="kpi-label">Total pendapatan</span><span class="kpi-icon kpi-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5h-14A2.5 2.5 0 0 1 2.5 17V6A2.5 2.5 0 0 1 5 3.5h12"/><path d="M16 12h5m-4 0h.01"/></svg></span></div>
+            <p class="kpi-value" id="total-revenue">—</p>
+            <p class="kpi-footnote"><span class="trend-arrow" aria-hidden="true">↗</span> Total nilai penjualan</p>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-top"><span class="kpi-label">Total transaksi</span><span class="kpi-icon kpi-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h8l4 4v13H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z"/><path d="M14.5 3.5v5h5m-10 4h6m-6 4h6"/></svg></span></div>
+            <p class="kpi-value" id="total-orders">—</p>
+            <p class="kpi-footnote">Jumlah pesanan tercatat</p>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-top"><span class="kpi-label">Produk terjual</span><span class="kpi-icon kpi-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3.5 8.5 4.7v7.6L12 20.5l-8.5-4.7V8.2L12 3.5Z"/><path d="m3.8 8.3 8.2 4.6 8.2-4.6M12 13v7.2m-4.2-14 8.3 4.7"/></svg></span></div>
+            <p class="kpi-value" id="total-units">—</p>
+            <p class="kpi-footnote">Total unit dari semua produk</p>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-top"><span class="kpi-label">Rata-rata nilai transaksi</span><span class="kpi-icon kpi-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18.5h16M6 15l4-4 3 2 5-6m0 0h-4m4 0v4"/></svg></span></div>
+            <p class="kpi-value" id="average-order-value">—</p>
+            <p class="kpi-footnote">Pendapatan per transaksi</p>
+          </article>
+        </section>
+
+        <section class="charts-section" id="charts" aria-label="Grafik penjualan">
+          <article class="panel chart-panel revenue-panel">
+            <div class="panel-heading">
+              <div><h2>Tren pendapatan bulanan</h2><p>Pergerakan nilai penjualan setiap bulan</p></div>
+              <span class="panel-tag">Pendapatan</span>
+            </div>
+            <div class="chart-container chart-line"><canvas id="revenue-chart" role="img" aria-label="Grafik garis tren pendapatan bulanan"></canvas></div>
+          </article>
+          <article class="panel chart-panel">
+            <div class="panel-heading">
+              <div><h2>Penjualan per produk</h2><p>Perbandingan unit yang terjual</p></div>
+              <span class="panel-tag">Unit</span>
+            </div>
+            <div class="chart-container chart-bar"><canvas id="product-chart" role="img" aria-label="Grafik batang jumlah unit terjual per produk"></canvas></div>
+          </article>
+          <article class="panel chart-panel">
+            <div class="panel-heading">
+              <div><h2>Distribusi kategori</h2><p>Proporsi unit terjual per kategori</p></div>
+              <span class="panel-tag">Komposisi</span>
+            </div>
+            <div class="chart-container chart-pie"><canvas id="category-chart" role="img" aria-label="Grafik pie distribusi unit terjual per kategori"></canvas></div>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="panel table-panel" id="sales-table">
+            <div class="panel-heading table-heading">
+              <div><h2>Ringkasan produk</h2><p>Performa setiap produk pada filter aktif</p></div>
+              <span class="result-count" id="result-count">0 produk</span>
+            </div>
+            <div class="table-tools">
+              <label class="search-field">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                <input type="search" id="product-search" placeholder="Cari produk..." aria-label="Cari produk">
+              </label>
+              <label class="select-field sort-field"><span class="visually-hidden">Urutkan produk</span>
+                <select id="sort-filter" aria-label="Urutkan produk">
+                  <option value="revenue">Pendapatan tertinggi</option>
+                  <option value="units">Jumlah terjual</option>
+                </select>
+              </label>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th scope="col">Nama produk</th><th scope="col">Kategori</th><th scope="col" class="numeric">Jumlah terjual</th><th scope="col" class="numeric">Jumlah transaksi</th><th scope="col" class="numeric">Total pendapatan</th></tr></thead>
+                <tbody id="product-table-body"></tbody>
+              </table>
+              <p class="empty-state" id="table-empty" hidden>Tidak ada produk yang cocok dengan pencarian.</p>
+            </div>
+          </article>
+          <article class="panel insights-panel">
+            <div class="panel-heading">
+              <div><h2>Insight otomatis</h2><p>Temuan berdasarkan filter aktif</p></div>
+              <span class="insight-spark" aria-hidden="true">✦</span>
+            </div>
+            <ul class="insight-list">
+              <li><span class="insight-number">01</span><div><span class="insight-label">Produk terlaris</span><strong id="best-product">—</strong></div></li>
+              <li><span class="insight-number">02</span><div><span class="insight-label">Kategori dominan</span><strong id="top-category">—</strong></div></li>
+              <li><span class="insight-number">03</span><div><span class="insight-label">Bulan pendapatan tertinggi</span><strong id="best-month">—</strong></div></li>
+              <li><span class="insight-number">04</span><div><span class="insight-label">Rata-rata pendapatan bulanan</span><strong id="monthly-average">—</strong></div></li>
+            </ul>
+          </article>
+        </section>
+
+        <footer class="page-footer">
+          <span>© 2025 SalesVision Dashboard</span>
+          <span>Data simulasi untuk keperluan pembelajaran</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
