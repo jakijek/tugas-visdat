@@ -33,8 +33,10 @@ Aplikasi dashboard statis telah dibuat dan berjalan secara lokal. Data yang digu
 - Repository Git lokal telah dibuat dan branch `main` dipush ke [github.com/jakijek/tugas-visdat](https://github.com/jakijek/tugas-visdat).
 - Commit publik: `c779c33231568718939254125b5eb4366c95e330` (`Finalize SalesVision dashboard`); branch remote terverifikasi dan README publik merespons HTTP 200.
 - `.gitignore`, source aplikasi, dokumentasi, laporan, dan screenshot disertakan. `PROMPT.MD` serta stylesheet lama tidak diunggah karena bukan bagian runtime aplikasi.
-- Deployment Vercel belum tersedia: Vercel CLI dan binding proyek lokal tidak ditemukan, dan dashboard Vercel meminta login.
-- Tidak ada URL deployment yang dapat diverifikasi. Deployment menunggu pemilik akun masuk ke Vercel dan menyelesaikan/menyetujui koneksi proyek; kredensial tidak diminta atau dibagikan.
+- Proyek `tugas-visdat-6kt2` diimpor dari repository GitHub dan berhasil dideploy sebagai static site.
+- URL publik: [https://tugas-visdat-6kt2.vercel.app](https://tugas-visdat-6kt2.vercel.app); halaman, `data.json`, dan `script.js` merespons HTTP 200.
+- Browser pada deployment publik mengonfirmasi chart line/bar/pie, KPI dan tabel termuat, filter kuartal/kategori, pencarian, sorting, tema/localStorage, ekspor CSV, serta navigasi seluler berfungsi.
+- Tidak ada kredensial atau API key aplikasi yang diperlukan; konfigurasi 9Router tidak diakses.
 
 ## Menjalankan aplikasi
 
