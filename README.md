@@ -121,5 +121,5 @@ Dashboard pada smartphone (390 px):
 
 ## Identitas mahasiswa
 
-- Nama: **[Nama Mahasiswa]**
-- NIM: **[NIM]**
+- Nama: **[Muhammad Zaki Fauzan]**
+- NIM: **[231110084]**
