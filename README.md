@@ -117,7 +117,7 @@ Dashboard pada smartphone (390 px):
 ## Tautan proyek
 
 - Repository GitHub: [jakijek/tugas-visdat](https://github.com/jakijek/tugas-visdat)
-- Deployment Vercel: menunggu deployment
+- Deployment Vercel: belum tersedia (menunggu akses akun Vercel untuk deployment)
 
 ## Identitas mahasiswa
 

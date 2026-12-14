@@ -30,11 +30,11 @@ Aplikasi dashboard statis telah dibuat dan berjalan secara lokal. Data yang digu
 
 ## Status GitHub dan Vercel
 
-- Workspace ini **belum merupakan repository Git**: direktori `.git` dan remote GitHub belum ada.
-- Belum ada commit atau push.
-- Tidak ditemukan binding proyek `.vercel/project.json`; Vercel CLI tidak terpasang.
-- URL repository GitHub dan URL deployment Vercel belum tersedia, sehingga tidak dapat diverifikasi atau dimasukkan sebagai URL sebenarnya.
-- Push dan deployment publik belum dilakukan. Keduanya menunggu URL tujuan dan persetujuan eksplisit pemilik proyek.
+- Repository Git lokal telah dibuat dan branch `main` dipush ke [github.com/jakijek/tugas-visdat](https://github.com/jakijek/tugas-visdat).
+- Commit publik: `c779c33231568718939254125b5eb4366c95e330` (`Finalize SalesVision dashboard`); branch remote terverifikasi dan README publik merespons HTTP 200.
+- `.gitignore`, source aplikasi, dokumentasi, laporan, dan screenshot disertakan. `PROMPT.MD` serta stylesheet lama tidak diunggah karena bukan bagian runtime aplikasi.
+- Deployment Vercel belum tersedia: Vercel CLI dan binding proyek lokal tidak ditemukan, dan dashboard Vercel meminta login.
+- Tidak ada URL deployment yang dapat diverifikasi. Deployment menunggu pemilik akun masuk ke Vercel dan menyelesaikan/menyetujui koneksi proyek; kredensial tidak diminta atau dibagikan.
 
 ## Menjalankan aplikasi
 
